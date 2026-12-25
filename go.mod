@@ -1,6 +1,6 @@
 module github.com/deploys-app/cloudflare-syncer
 
-go 1.27.0
+go 1.27.5
 
 require (
 	cloud.google.com/go/pubsub v1.47.0
